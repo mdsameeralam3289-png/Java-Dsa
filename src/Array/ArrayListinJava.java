@@ -1,7 +1,7 @@
 package Array;
 
 import java.util.ArrayList;
-
+import java.util.Collections;
 public class ArrayListinJava {
     public static void main(String[] args) {
 
@@ -12,8 +12,10 @@ public class ArrayListinJava {
         arr.add(18);
         arr.add(10);
         arr.set(2,16);
-        arr.remove(4);
+//        arr.remove(4);
         System.out.println(arr.get(2));
+        System.out.println(arr);
+        Collections.reverse(arr);
         System.out.println(arr);
 
         int n = arr.size();
